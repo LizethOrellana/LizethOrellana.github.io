@@ -1,0 +1,24 @@
+<svg width="400" height="200" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="#FF4F93" stroke-width="2" opacity="0.35">
+        <line x1="0" y1="100" x2="100" y2="100"></line>
+        <circle cx="100" cy="100" r="5" fill="#FF4F93"></circle>
+
+        <line x1="100" y1="100" x2="150" y2="50"></line>
+        <circle cx="150" cy="50" r="4" fill="#FF4F93"></circle>
+
+        <line x1="100" y1="100" x2="150" y2="150"></line>
+        <circle cx="150" cy="150" r="4" fill="#FF4F93"></circle>
+
+        <line x1="150" y1="50" x2="220" y2="50"></line>
+        <circle cx="220" cy="50" r="4" fill="#FF4F93"></circle>
+
+        <line x1="150" y1="150" x2="220" y2="150"></line>
+        <circle cx="220" cy="150" r="4" fill="#FF4F93"></circle>
+
+        <line x1="220" y1="50" x2="280" y2="20"></line>
+        <circle cx="280" cy="20" r="4" fill="#FF4F93"></circle>
+
+        <line x1="220" y1="150" x2="280" y2="180"></line>
+        <circle cx="280" cy="180" r="4" fill="#FF4F93"></circle>
+    </g>
+</svg>
